@@ -1,6 +1,6 @@
 # Site Trace
 
-[中文](#中文) · [English](#english) · [中文报告](preview-zh.jpg) · [Sample report](preview.jpg)
+[打开示例报告 · Explore the report](https://321565.github.io/site-trace/) · [中文](#中文) · [English](#english)
 
 电脑上好好的图片，怎么一上线就没了？  
 The image was there on your laptop. Why did it disappear when you published the site?
@@ -13,11 +13,11 @@ Site Trace 会在发布前检查你准备上传的文件夹。打开报告，点
 
 ![第 9 行的链接写成了 checkin，目标页面里的标题用的是 check-in](preview-zh.jpg)
 
-**想看看效果？** 在 GitHub 点 **Code → Download ZIP**，解压后打开 `index.html`，点右上角「中文」。这是一个虚构的海边旅行指南的检查结果。试着点第 9 行，看看为什么页面能打开，却跳不到「入住」这一节。
+**想看看效果？** [打开示例报告](https://321565.github.io/site-trace/)，点右上角「中文」。这是一个虚构的海边旅行指南的检查结果。试着点第 9 行，看看为什么页面能打开，却跳不到「入住」这一节。
 
 ### 检查自己的网站
 
-需要 Python 3.10 或更新版本。把 `site_trace.py` 和 `index.html` 放在一起，不用装其他包。下面假设你准备上传的成品目录叫 `dist`。
+需要 Python 3.10 或更新版本。在 GitHub 点 **Code → Download ZIP**，解压后把 `site_trace.py` 和 `index.html` 放在一起，不用装其他包。下面假设你准备上传的成品目录叫 `dist`。
 
 ```sh
 python site_trace.py dist --html report.html
@@ -45,7 +45,7 @@ Point Site Trace at the folder you plan to publish. It reads the HTML, compares 
 
 ### Try the example
 
-Extract the ZIP and open `index.html` in a browser. It contains a sample report for a fictional seaside guide. Pick line 9. The destination exists, but the page calls the section `check-in` and the link says `checkin`.
+[Open the sample report](https://321565.github.io/site-trace/) for a fictional seaside guide. Pick line 9. The destination exists, but the page calls the section `check-in` and the link says `checkin`. To view it offline, open `index.html` from the extracted ZIP.
 
 ### Check a build
 
